@@ -2,18 +2,15 @@
 
 #EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",Kurdish Channel 1
 https://ava.news/livewatch
-https://www.channel8.com/kurdish/live
-https://www.rudaw.net/english/live-tv
-https://www.kurdistan24.net/ckb/live
 
 #EXTINF:-1 tvg-logo="" group-title="World Channels",World Channel 1
-
+https://www.channel8.com/kurdish/live
 
 #EXTINF:-1 tvg-logo="" group-title="Kurdish Dubbed Movies & Series",Kurdish Dubbed 1
-
+https://www.rudaw.net/english/live-tv
 
 #EXTINF:-1 tvg-logo="" group-title="New Foreign Movies",Foreign Movie 1
-
+https://www.kurdistan24.net/ckb/live
 
 #EXTINF:-1 tvg-logo="" group-title="Sports",Sport Channel 1
 
