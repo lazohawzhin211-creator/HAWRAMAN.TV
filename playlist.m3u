@@ -1,28 +1,13 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",Kurdish Channel 1
-https://ava.news/livewatch
+#EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",AVA TV
+https://example.com/ava.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="World Channels",World Channel 1
-https://www.channel8.com/kurdish/live
+#EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",Channel 8
+https://example.com/channel8.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Kurdish Dubbed Movies & Series",Kurdish Dubbed 1
-https://www.rudaw.net/english/live-tv
+#EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",Rudaw TV
+https://example.com/rudaw.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="New Foreign Movies",Foreign Movie 1
-https://www.kurdistan24.net/ckb/live
-
-#EXTINF:-1 tvg-logo="" group-title="Sports",Sport Channel 1
-
-
-#EXTINF:-1 tvg-logo="" group-title="beIN SPORTS",beIN SPORTS 1
-
-
-#EXTINF:-1 tvg-logo="" group-title="Alwan Sport",Alwan Sport 1
-
-
-#EXTINF:-1 tvg-logo="" group-title="Cartoons",Cartoon 1
-
-
-#EXTINF:-1 tvg-logo="" group-title="Arabic Songs",Arabic Music 1
-
+#EXTINF:-1 tvg-logo="" group-title="Kurdish (+200)",Kurdistan 24
+https://example.com/k24.m3u8
